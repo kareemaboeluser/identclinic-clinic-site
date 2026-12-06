@@ -110,7 +110,12 @@
   .i-anim [data-reveal]{opacity:1;transform:none;transition:opacity .15s linear}
 }
 
-.i-band{position:relative;margin:clamp(20px,4vw,48px) 0 0;height:clamp(200px,30vw,340px);overflow:hidden;background:#cfc8b8}
+.i-band{position:relative;margin:clamp(20px,4vw,48px) 0 0;height:clamp(250px,34vw,410px);overflow:hidden;background:#cfc8b8}
 .i-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.i-band__arch{position:absolute;inset:0;width:100%;height:100%;padding:18px 0 34px;z-index:1}
-.i-band figcaption{position:absolute;z-index:2;inset-inline:0;bottom:0;padding:8px clamp(18px,5vw,56px);font-size:11px;color:var(--ink);letter-spacing:.03em}
+.i-band__arch{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.i-pl-tooth path{stroke-width:1.6}
+.i-pl-thin{stroke-width:.9}
+.i-pl-num text{fill:#101010;font-family:var(--f-d);font-size:19px;letter-spacing:0}
+.i-pl-cap text{fill:#101010;font-family:var(--f-d);font-size:23px;letter-spacing:0}
+.i-pl-cap .i-pl-sm{font-size:16px;fill:#4a4a45}
+.i-cap{margin:10px clamp(18px,5vw,56px) 0;font-size:11.5px;color:#5d574a;letter-spacing:.03em}
