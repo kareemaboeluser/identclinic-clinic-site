@@ -1,4 +1,5 @@
 import React from 'react';
+import plaster from './assets/plaster.jpg';
 
 const TEL = 'tel:+2035805034';
 const MAIL = 'mailto:identclinicdr@gmail.com';
@@ -139,6 +140,24 @@ export function App() {
             </ul>
           </div>
         </section>
+
+        <figure className="i-band" aria-hidden="true">
+          <img src={plaster} alt="" width={1600} height={1600} loading="lazy" decoding="async" />
+          <svg className="i-band__arch" viewBox="0 0 600 240" focusable="false">
+            <g fill="none" stroke="#101010" strokeWidth="1.3" strokeLinecap="round">
+              <path d="M60 210 C60 70 160 24 300 24 S540 70 540 210" />
+              <path d="M104 210 C104 96 188 58 300 58 S496 96 496 210" opacity=".6" />
+              <g opacity=".85">
+                <ellipse cx="122" cy="150" rx="15" ry="22" /><ellipse cx="146" cy="108" rx="14" ry="20" />
+                <ellipse cx="180" cy="78" rx="13" ry="18" /><ellipse cx="226" cy="58" rx="12" ry="17" />
+                <ellipse cx="270" cy="50" rx="12" ry="17" /><ellipse cx="330" cy="50" rx="12" ry="17" />
+                <ellipse cx="374" cy="58" rx="12" ry="17" /><ellipse cx="420" cy="78" rx="13" ry="18" />
+                <ellipse cx="454" cy="108" rx="14" ry="20" /><ellipse cx="478" cy="150" rx="15" ry="22" />
+              </g>
+            </g>
+          </svg>
+          <figcaption>رسم توضيحي لقوس الأسنان · خلفية جص، من ويكيميديا كومنز (CC0)</figcaption>
+        </figure>
 
         <section className="i-ch" id="hours">
           <div className="i-margin">
